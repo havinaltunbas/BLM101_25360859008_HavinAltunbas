@@ -4,6 +4,8 @@
 
 Ad Soyad:Havin Altunbaş
 Öğrenci Numarası:25360859008
+Proje Adı:Makine Döngüsü ve Akümülatör (Accumulator) CPU 
+Simülatörü 
 
 Proje Konusu
 
